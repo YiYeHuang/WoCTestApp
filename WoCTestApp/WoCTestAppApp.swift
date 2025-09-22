@@ -11,7 +11,8 @@ import SwiftUI
 struct WoCTestAppApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainView()
         }
+        .defaultSize(width: 1000, height: 700)
     }
 }
